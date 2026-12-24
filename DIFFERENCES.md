@@ -10,12 +10,12 @@
 - классы `com.mamoru.sjwskills.stealth.StealthDetection` / `StealthPolicy` существуют, но
   **не используются** ни одним классом мода (поиск по ссылкам показывает только собственные
   файлы; в `neoforge.mods.toml` нет зависимостей от них);
-- backstab/stealth-крит, осведомлённость и направление удара находятся в `sjw_fixes`
-  (`StealthCritCooldownManagerMixin`, `GuardBreakCrit`, `StealthMultipliers`) и в оригинальном
-  `StealthCritCooldownManager`; `sjw_skills` в этой цепочке не участвует.
+- backstab/stealth-крит, осведомлённость и направление удара находятся в `sj_mamoru_addon`
+  (`dev`, `StealthCritCooldownManagerMixin`, `GuardBreakCrit`, `StealthMultipliers`); `sjw_skills`
+  в этой цепочке не участвует. В `sengoku-jidai-neoforge` (`mamoru`) backstab-изменений нет.
 
-Поэтому в этом раунде `sjw_skills` не патчился: патч backstab внесён в `sjw_fixes` (см.
-`DIFFS/sjw-fixes/`), а awareness helper — в оригинальный мод. Если хочется, чтобы
+Поэтому `sjw_skills` не патчился: backstab остаётся в `sj_mamoru_addon` (см.
+`DIFFS/sj-mamoru-addon/`); в оригинальном sengoku backstab-изменений нет. Если хочется, чтобы
 `StealthDetection`/`StealthPolicy` стали частью боевой системы, это отдельная задача:
 их нужно подключить к `sjw_fixes`/оригиналу и добавить зависимость в `neoforge.mods.toml`.
 
