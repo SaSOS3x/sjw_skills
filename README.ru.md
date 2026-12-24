@@ -9,7 +9,7 @@ English version: [README.md](README.md).
 
 - Клиентское прицеливание/зум мушкета и клавиши.
 - Заготовки stealth-политики (`StealthDetection` / `StealthPolicy`); пока не подключены к бою —
-  backstab и осведомлённость сейчас живут в `sengoku-jidai-neoforge` (`mamoru`).
+  backstab и осведомлённость сейчас живут в `sj_mamoru_addon` (`dev`).
 - В планах: система навыков/боевых искусств поверх боя Sengoku Jidai (навыки оружия, стойки,
   техники, кулдауны и прогрессия).
 

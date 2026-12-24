@@ -9,8 +9,7 @@ Russian version: [README.ru.md](README.ru.md).
 
 - Client-side musket aiming / zoom handling and keybinds.
 - Stealth policy scaffolding (`StealthDetection` / `StealthPolicy`); these helpers are not yet
-  wired into combat — backstab and awareness currently live in `sengoku-jidai-neoforge`
-  (`mamoru`).
+  wired into combat — backstab and awareness currently live in `sj_mamoru_addon` (`dev`).
 - Planned: a skill/martial-arts system on top of Sengoku Jidai combat (weapon skills, stances,
   techniques, cooldowns and progression).
 
