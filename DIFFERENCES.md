@@ -17,7 +17,7 @@
 Поэтому `sjw_skills` не патчился: backstab остаётся в `sj_mamoru_addon` (см.
 `DIFFS/sj-mamoru-addon/`); в оригинальном sengoku backstab-изменений нет. Если хочется, чтобы
 `StealthDetection`/`StealthPolicy` стали частью боевой системы, это отдельная задача:
-их нужно подключить к `sjw_fixes`/оригиналу и добавить зависимость в `neoforge.mods.toml`.
+их нужно подключить к `sj_mamoru_addon`/оригиналу и добавить зависимость в `neoforge.mods.toml`.
 
 ## Отличие от оригинала
 
